@@ -482,7 +482,7 @@
   <g clip-path="url(#spkC)"><path class="spk-area" d="M790,86 L797.12,86 L804.23,86 L811.35,86 L818.46,86 L825.58,86 L832.69,86 L839.81,86 L846.92,86 L854.04,86 L861.15,86 L868.27,86 L875.38,86 L882.5,86 L889.62,86 L896.73,86 L903.85,86 L910.96,86 L918.08,86 L925.19,86 L932.31,86 L939.42,86 L946.54,86 L953.65,86 L960.77,86 L967.88,86 L975,86 L982.12,86 L989.23,86 L996.35,86 L1003.46,86 L1010.58,86 L1017.69,86 L1024.81,86 L1031.92,86 L1039.04,86 L1046.15,86 L1053.27,86 L1060.38,86 L1067.5,86 L1074.62,86 L1081.73,86 L1088.85,86 L1095.96,86 L1103.08,86 L1110.19,86 L1117.31,86 L1124.42,62 L1131.54,86 L1138.65,86 L1145.77,86 L1152.88,62 L1160,86 L1160,86 L790,86 Z"/><path class="spk-line" d="M790,86 L797.12,86 L804.23,86 L811.35,86 L818.46,86 L825.58,86 L832.69,86 L839.81,86 L846.92,86 L854.04,86 L861.15,86 L868.27,86 L875.38,86 L882.5,86 L889.62,86 L896.73,86 L903.85,86 L910.96,86 L918.08,86 L925.19,86 L932.31,86 L939.42,86 L946.54,86 L953.65,86 L960.77,86 L967.88,86 L975,86 L982.12,86 L989.23,86 L996.35,86 L1003.46,86 L1010.58,86 L1017.69,86 L1024.81,86 L1031.92,86 L1039.04,86 L1046.15,86 L1053.27,86 L1060.38,86 L1067.5,86 L1074.62,86 L1081.73,86 L1088.85,86 L1095.96,86 L1103.08,86 L1110.19,86 L1117.31,86 L1124.42,62 L1131.54,86 L1138.65,86 L1145.77,86 L1152.88,62 L1160,86"/></g>
   <circle class="spk-peak" cx="1124.42" cy="62" r="3.2"/><circle class="spk-ring" cx="1124.42" cy="62" r="3.2" style="transform-origin:1124.42px 62px"/>
   <text class="mono spk-t" x="1160" y="52" text-anchor="end">rythme / semaine &#xB7; pic 2</text>
-  <circle class="don-bg" cx="1132" cy="124" r="20"/><circle class="don" cx="1132" cy="124" r="20" style="stroke-dasharray:0.69 125.66;transform-origin:1132px 124px"/><text class="mono don-t" x="1132" y="128" text-anchor="middle">1%</text>
+  <circle class="don-bg" cx="1132" cy="124" r="20"/><circle class="don" cx="1132" cy="124" r="20" style="stroke-dasharray:0.68 125.66;transform-origin:1132px 124px"/><text class="mono don-t" x="1132" y="128" text-anchor="middle">1%</text>
   <defs><linearGradient id="barShG" x1="0" x2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".75"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient><clipPath id="barClip"><rect x="468" y="194" width="690" height="7" rx="2"/></clipPath></defs><g clip-path="url(#barClip)"><rect class="bar-glint" x="408" y="192" width="60" height="11" fill="url(#barShG)"/></g>
   <polygon class="tabm" points="44,284 51,284 47,304 40,304" style="transform-origin:40px 304px;animation-delay:0.6s"/>
   <text class="mono tabl" x="62" y="299" style="animation-delay:0.7s">CALENDRIER</text>
@@ -873,8 +873,9 @@
   <rect class="h v0" x="856" y="418" width="12" height="12" rx="2.5" style="transform-origin:862px 424px;animation-delay:1.91s"/>
   <rect class="h v0" x="872" y="322" width="12" height="12" rx="2.5" style="transform-origin:878px 328px;animation-delay:1.83s"/>
   <rect class="h v0" x="872" y="338" width="12" height="12" rx="2.5" style="transform-origin:878px 344px;animation-delay:1.85s"/>
+  <rect class="h v0" x="872" y="354" width="12" height="12" rx="2.5" style="transform-origin:878px 360px;animation-delay:1.86s"/>
   <rect class="best" x="789" y="383" width="18" height="18" rx="4"/>
-  <rect class="today" x="871" y="337" width="14" height="14" rx="3" style="transform-origin:878px 344px"/>
+  <rect class="today" x="871" y="353" width="14" height="14" rx="3" style="transform-origin:878px 360px"/>
   <polygon class="tabm" points="1008,284 1015,284 1011,304 1004,304" style="transform-origin:1004px 304px;animation-delay:0.7s"/>
   <text class="mono tabl" x="1026" y="299" style="animation-delay:0.8s">CONTACT</text>
   <line class="tabr" x1="1132.6" y1="294" x2="1168.6" y2="294" style="transform-origin:1132.6px 294px;animation-delay:0.9s"/>
@@ -889,5 +890,5 @@
 </svg>
 
   <text class="pg-foot" x="40" y="1200">github.com/Minka-a</text>
-  <text class="pg-foot" x="1220" y="1200" text-anchor="end">mis &#xE0; jour le 21/12/2026</text>
+  <text class="pg-foot" x="1220" y="1200" text-anchor="end">mis &#xE0; jour le 22/12/2026</text>
 </svg>
